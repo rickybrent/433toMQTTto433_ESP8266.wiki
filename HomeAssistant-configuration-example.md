@@ -35,6 +35,7 @@
         min: 0
         max: 3
         step: 1
+    
     automation: 
       - alias: "Bedroom Fan Speed"
         hide_entity: True
