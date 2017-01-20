@@ -11,5 +11,5 @@ Solder wires from the remote to the GPIO pins of your choice, alter the code app
 
 The single light button toggles the lights when pressed, dimming and brightening when it is held down. Dimming was too difficult to reliably control over MQTT, but toggling works, though the program can get mixed up on if it is off or on if the ESP8266 reboots with the light turned on. 
 
-
-
+There is a configuration example for Home Assistant available here: 
+[HomeAssistant-configuration-example](HomeAssistant-configuration-example)
