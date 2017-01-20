@@ -4,6 +4,7 @@ This fan kit doesn't use 433 mhz, but you can still wire it up to the remote con
 
 There are pins along the bottom right that correspond to the buttons on the remote. There is also an unused button not used by the fan; it lights the led when pressed, but does not seem to do anything.
 
+![Circuit from the Remote Control](http://rickybrent.com/images/fan-remote-circuit.jpg)
 From the bottom right toward the top, the pins do this:
 Nothing, nothing, nothing, light/dimmer button, fan high, fan medium, nothing, fan stop, fan low.
 
