@@ -26,8 +26,8 @@
         payload_medium_speed: "2"
         payload_low_speed: "1"
 
-    # input_slider and automation sections needed for better fan control.
-    input_slider:
+    # input_number and automation sections needed for better fan control.
+    input_number:
       bedroom_fan_speed:
         name: "Fan Speed"
         icon: mdi:fan
@@ -41,11 +41,11 @@
         hide_entity: True
         trigger:
           platform: state
-          entity_id: input_slider.bedroom_fan_speed
+          entity_id: input_number.bedroom_fan_speed
         action:
           service: mqtt.publish
           data:
             topic: "home/commands/MQTTtoFan/speed"
-            payload_template: "{{ states('input_slider.bedroom_fan_speed') | int }}"
+            payload_template: "{{ states('input_number.bedroom_fan_speed') | int }}"
             retain: false
             qos: 0
